@@ -1,0 +1,23 @@
+# 1. 忽略整个数据集文件夹（这一句就会忽略 data 下面的所有图片和文件夹）
+data/
+
+# 2. 忽略所有的压缩包（防止你以后在外面手滑解压）
+*.tar.gz
+*.zip
+*.rar
+
+# 3. 虚拟环境及缓存（这些也是几百MB的大户）
+venv/
+env/
+.env/
+__pycache__/
+.idea/
+.vscode/
+
+# 4. 深度学习模型权重（极大概率你本地也有这些，务必忽略）
+*.pth
+*.pt
+*.bin
+*.safetensors
+models/
+checkpoints/
